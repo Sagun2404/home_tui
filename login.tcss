@@ -1,0 +1,30 @@
+#wrapper {
+    align: center middle;
+    height: 100%;
+}
+
+#login_box {
+    width: 40;
+    padding: 2;
+    border: round white;
+    background: $surface;
+}
+
+#title {
+    content-align: center middle;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+Input {
+    margin-bottom: 1;
+}
+
+Button {
+    margin-top: 1;
+}
+
+#error_msg {
+    margin-top: 1;
+    color: red;
+}
